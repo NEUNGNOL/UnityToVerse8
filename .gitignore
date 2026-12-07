@@ -1,0 +1,4 @@
+node_modules/
+dist/
+*_Verse8/
+.verse8-stage-*/
